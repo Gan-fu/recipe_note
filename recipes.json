@@ -687,6 +687,29 @@
       ],
       "memo": "_No response_",
       "created_at": "2026-10-26"
+    },
+    {
+      "id": "satsumaimosalad",
+      "title": "さつまいもサラダ",
+      "category": "side_dish_cold",
+      "image": "images/side_dish_cold/satsumaimosalad-20261216.webp",
+      "ingredients": [
+        "さつまいも",
+        "ベーコン",
+        "たまねぎ",
+        "にんじん"
+      ],
+      "seasonings": [
+        "塩",
+        "胡椒",
+        "マヨネーズ",
+        "粒マスタード"
+      ],
+      "steps": [
+        "ポテトサラダと同じ"
+      ],
+      "memo": "_No response_",
+      "created_at": "2026-12-16"
     }
   ]
 }
