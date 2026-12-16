@@ -710,6 +710,30 @@
       ],
       "memo": "_No response_",
       "created_at": "2026-12-16"
+    },
+    {
+      "id": "shoyunabe",
+      "title": "醤油鍋",
+      "category": "main_dish",
+      "image": "images/main_dish/shoyunabe-20261216.webp",
+      "ingredients": [
+        "鍋の具材"
+      ],
+      "seasonings": [
+        "醤油",
+        "みりん",
+        "酒",
+        "砂糖",
+        "にんにく",
+        "しょうが",
+        "めんつゆ or 白だし"
+      ],
+      "steps": [
+        "水と調味料を入れて加熱する",
+        "具材を入れて煮る"
+      ],
+      "memo": "にんにくとしょうがはチューブで良い",
+      "created_at": "2026-12-16"
     }
   ]
 }
