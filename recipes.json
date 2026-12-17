@@ -815,6 +815,26 @@
       ],
       "memo": "紅生姜が余った時のレシピ",
       "created_at": "2026-12-17"
+    },
+    {
+      "id": "calnetas",
+      "title": "タコス（カルニタス）",
+      "category": "main_dish",
+      "image": "images/main_dish/calnetas-20261217.webp",
+      "ingredients": [
+        "トルティーヤ",
+        "マサハリナ　350g",
+        "塩　小さじ2",
+        "水　450g"
+      ],
+      "seasonings": [
+        "別途整理"
+      ],
+      "steps": [
+        "別途整理"
+      ],
+      "memo": "_No response_",
+      "created_at": "2026-12-17"
     }
   ]
 }
