@@ -789,6 +789,32 @@
       ],
       "memo": "チーズはパルミジャーノやグラナパダーノを削ると本格的になる",
       "created_at": "2026-12-17"
+    },
+    {
+      "id": "benishogayaki",
+      "title": "紅生姜焼き",
+      "category": "main_dish",
+      "image": "images/main_dish/benishogayaki-20261217.webp",
+      "ingredients": [
+        "豚肉",
+        "玉ねぎ",
+        "紅生姜"
+      ],
+      "seasonings": [
+        "醤油",
+        "みりん",
+        "砂糖",
+        "酒",
+        "おろし生姜",
+        "おろしにんにく",
+        "塩",
+        "胡椒"
+      ],
+      "steps": [
+        "生姜焼きと同じ"
+      ],
+      "memo": "紅生姜が余った時のレシピ",
+      "created_at": "2026-12-17"
     }
   ]
 }
