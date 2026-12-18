@@ -835,6 +835,30 @@
       ],
       "memo": "_No response_",
       "created_at": "2026-12-17"
+    },
+    {
+      "id": "tonyu_soupcurry",
+      "title": "豆乳スープカレー",
+      "category": "main_dish",
+      "image": "images/main_dish/tonyu_soupcurry-20261218.webp",
+      "ingredients": [
+        "豆乳 200ml",
+        "鶏肉",
+        "玉ねぎ",
+        "しめじ",
+        "にんじん",
+        "ゆで卵、ブロッコリー、パプリカ、ナス、白菜、じゃがいもなどスープカレーに合う食材"
+      ],
+      "seasonings": [
+        "スパイス",
+        "コンソメ"
+      ],
+      "steps": [
+        "食材と調味料を煮る",
+        "最後に豆乳を加えて味を整える"
+      ],
+      "memo": "_No response_",
+      "created_at": "2026-12-18"
     }
   ]
 }
