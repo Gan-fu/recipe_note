@@ -859,6 +859,29 @@
       ],
       "memo": "_No response_",
       "created_at": "2026-12-18"
+    },
+    {
+      "id": "nasu_hiki_miso",
+      "title": "ナスとひき肉の味噌炒め",
+      "category": "main_dish",
+      "image": "images/main_dish/nasu_hiki_miso-20261218.webp",
+      "ingredients": [
+        "ナス",
+        "にんじん",
+        "ピーマン",
+        "ひき肉"
+      ],
+      "seasonings": [
+        "甜麺醤（もしくは味噌）",
+        "醤油",
+        "砂糖",
+        "酒"
+      ],
+      "steps": [
+        "炒めて調味料を絡める"
+      ],
+      "memo": "_No response_",
+      "created_at": "2026-12-18"
     }
   ]
 }
