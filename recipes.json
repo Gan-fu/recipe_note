@@ -882,6 +882,34 @@
       ],
       "memo": "_No response_",
       "created_at": "2026-12-18"
+    },
+    {
+      "id": "yasai_nikumaki",
+      "title": "野菜の肉巻き",
+      "category": "main_dish",
+      "image": "images/main_dish/yasai_nikumaki-20261218.webp",
+      "ingredients": [
+        "しゃぶしゃぶ用薄切り肉",
+        "にんじん",
+        "えのき",
+        "いんげん",
+        "アスパラ",
+        "その他お好みの野菜"
+      ],
+      "seasonings": [
+        "塩",
+        "胡椒",
+        "醤油",
+        "砂糖",
+        "酒",
+        "みりん"
+      ],
+      "steps": [
+        "野菜を肉で巻いて塩胡椒で焼く",
+        "その他の調味料を合わせて炒めながら絡める"
+      ],
+      "memo": "_No response_",
+      "created_at": "2026-12-18"
     }
   ]
 }
